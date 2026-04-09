@@ -30,7 +30,6 @@ function App() {
           <Alert alert={alert} />
           <Routes>
             <Route path="/" element={<Home showAlert={showAlert} />} />
-            <Route path="/about" element={<About />} />
             <Route path="/Login" element={<Login showAlert={showAlert} />} />
             <Route path="/Singup" element={<Singup showAlert={showAlert} />} />
           </Routes>

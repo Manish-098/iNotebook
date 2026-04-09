@@ -34,7 +34,7 @@ function Singup(props) {
         props.showAlert("Invalid Details", "danger");
       }
     } catch (error) {
-      // console.log(error.message);
+      console.log(error.message);
     }
   };
 
